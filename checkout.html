@@ -1,0 +1,349 @@
+<!-- checkout.html -->
+
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>checkout | maiden on black water advisor</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Poppins',sans-serif;
+  background:url('https://ici.net.au/blog/wp-content/uploads/2019/10/Become-a-Counsellor-1024x683.jpg') no-repeat center center/cover;
+  min-height:100vh;
+  color:white;
+}
+
+body::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,0.82);
+  z-index:-1;
+}
+
+header{
+  padding:25px;
+  text-align:center;
+  font-size:22px;
+  font-weight:700;
+}
+
+.container{
+  max-width:1000px;
+  margin:auto;
+  padding:20px;
+}
+
+.title{
+  text-align:center;
+  margin-bottom:40px;
+}
+
+.title h1{
+  font-size:40px;
+  margin-bottom:10px;
+}
+
+.title p{
+  color:#ccc;
+}
+
+.packages{
+  display:flex;
+  gap:25px;
+  flex-wrap:wrap;
+  justify-content:center;
+}
+
+.card{
+  width:280px;
+  background:rgba(255,255,255,0.06);
+  backdrop-filter:blur(8px);
+  border-radius:20px;
+  padding:25px;
+  transition:0.3s;
+  border:1px solid rgba(255,255,255,0.08);
+}
+
+.card:hover{
+  transform:translateY(-8px);
+}
+
+.card h2{
+  margin-bottom:10px;
+}
+
+.price{
+  font-size:30px;
+  font-weight:700;
+  margin:15px 0;
+  color:#ff4d4d;
+}
+
+.card ul{
+  list-style:none;
+  margin-top:15px;
+}
+
+.card ul li{
+  margin-bottom:10px;
+  color:#ddd;
+}
+
+.btn{
+  margin-top:20px;
+  width:100%;
+  padding:14px;
+  border:none;
+  border-radius:30px;
+  background:#ff4d4d;
+  color:white;
+  font-size:15px;
+  cursor:pointer;
+  transition:0.3s;
+  font-weight:600;
+}
+
+.btn:hover{
+  background:#ff1a1a;
+  transform:scale(1.03);
+}
+
+.checkout-box{
+  margin-top:60px;
+  background:rgba(255,255,255,0.05);
+  border-radius:20px;
+  padding:30px;
+}
+
+.checkout-box h2{
+  text-align:center;
+  margin-bottom:20px;
+}
+
+form{
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+input,
+select,
+textarea{
+  padding:14px;
+  border:none;
+  border-radius:12px;
+  background:rgba(255,255,255,0.08);
+  color:white;
+  font-family:'Poppins',sans-serif;
+}
+
+input::placeholder,
+textarea::placeholder{
+  color:#bbb;
+}
+
+.payment{
+  margin-top:20px;
+  background:rgba(255,255,255,0.04);
+  padding:20px;
+  border-radius:15px;
+}
+
+.payment h3{
+  margin-bottom:10px;
+}
+
+.payment p{
+  margin:6px 0;
+  color:#ddd;
+}
+
+footer{
+  text-align:center;
+  margin-top:50px;
+  padding:20px;
+  color:#aaa;
+}
+
+@media(max-width:700px){
+
+  .title h1{
+    font-size:28px;
+  }
+
+  .packages{
+    flex-direction:column;
+    align-items:center;
+  }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  maiden on black water advisor
+</header>
+
+<div class="container">
+
+  <div class="title">
+    <h1>checkout session</h1>
+    <p>pilih paket sesuai kebutuhan hidupmu</p>
+  </div>
+
+
+
+  <div class="packages">
+
+    <div class="card">
+      <h2>curhat is calling</h2>
+
+      <div class="price">
+        Rp50K
+      </div>
+
+      <ul>
+        <li>• durasi 30 menit sampai 1 jam</li>
+        <li>• via chat / call</li>
+        <li>• santai & personal</li>
+        <li>• hanya dapat memilih durasi 30 menit hingga 1 jam </li>
+      </ul>
+
+      <button class="btn" onclick="pilihPaket('Curhat Is Calling - per Waktu')">
+        pilih paket
+      </button>
+    </div>
+
+    <div class="card">
+      <h2>mingguan bareng</h2>
+
+      <div class="price">
+        Rp85K
+      </div>
+
+      <ul>
+        <li>• 1x seminggu</li>
+        <li>• 2 jam - 5 jam</li>
+        <li>• bisa ketemuan di lokasi kota</li>
+        <li>• mulai ketemu dari 12:00 siang - 06:45 malam
+      </ul>
+
+      <button class="btn" onclick="pilihPaket('Mingguan Bareng')">
+        pilih paket
+      </button>
+    </div>
+
+    <div class="card">
+      <h2>priority bulan</h2>
+
+      <div class="price">
+        Rp850K
+      </div>
+
+      <ul>
+        <li>• full support 1 bulan</li>
+        <li>• jadwal prioritas</li>
+        <li>• bisa private dirumah atau ketemuan di tempat publik</li>
+        <li>• ready menemani mulai dari jam 12:00 siang - 06:45 malam
+      </ul>
+
+      <button class="btn" onclick="pilihPaket('Priority Bulan')">
+        pilih paket
+      </button>
+    </div>
+
+  </div>
+
+<!-- form checkout -->
+
+  <div class="checkout-box">
+
+    <h2>form checkout</h2>
+
+    <form>
+
+      <input type="text" placeholder="nama lengkap">
+
+      <input type="text" placeholder="nomor whatsapp">
+
+      <input type="email" placeholder="email">
+
+      <input type="text" id="paketDipilih" placeholder="paket dipilih" readonly>
+
+      <select>
+        <option>pilih durasi</option>
+        <option>30 menit (khusus curhat is calling)</option>
+        <option>1 jam (khusus curhat is calling)</option>
+        <option>2 jam (khusus mingguan bareng)</option>
+        <option>5 jam (khusus mingguan bareng)</option>
+        <option>1 bulan (khusus priority bulan)</option>
+      </select>
+
+      <textarea rows="5" placeholder="tulis sedikit kebutuhan / cerita singkat"></textarea>
+
+    </form>
+
+    <!-- PEMBAYARAN -->
+
+    <div class="payment">
+
+      <h3>metode pembayaran</h3>
+
+      <p><b>BCA :</b> 17756690</p>
+      <p><b>a/n :</b> Xavier Advisor</p>
+
+      <br>
+
+      <p><b>admin pembayaran :</b></p>
+      <p>+62 812-6767-6767</p>
+
+      <br>
+
+      <a href="success.html">
+        <button class="btn">
+          lanjut konfirmasi pembayaran
+        </button>
+      </a>
+
+    </div>
+
+  </div>
+
+</div>
+
+<footer>
+  © 2026 maiden on black water advisor
+</footer>
+
+<script>
+
+function pilihPaket(namaPaket){
+  document.getElementById("paketDipilih").value = namaPaket;
+
+  window.scrollTo({
+    top: document.querySelector(".checkout-box").offsetTop,
+    behavior: "smooth"
+  });
+}
+
+</script>
+
+</body>
+</html>

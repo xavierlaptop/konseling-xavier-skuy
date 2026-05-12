@@ -1,0 +1,259 @@
+<!-- index.html -->
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>xiera advisor</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+
+  <style>
+
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      color: #fff;
+      background: url('https://ici.net.au/blog/wp-content/uploads/2019/10/Become-a-Counsellor-1024x683.jpg') no-repeat center center/cover;
+      scroll-behavior: smooth;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.75);
+      z-index: -1;
+    }
+
+    header {
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    nav a {
+      color: #fff;
+      margin-left: 15px;
+      text-decoration: none;
+      transition: 0.2s;
+    }
+
+    nav a:hover {
+      color: #ff4d4d;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    .hero h1 {
+      font-size: 42px;
+    }
+
+    .btn {
+      padding: 12px 25px;
+      background: #ff4d4d;
+      border: none;
+      color: #fff;
+      cursor: pointer;
+      margin-top: 20px;
+      border-radius: 25px;
+      transition: 0.3s;
+      white-space: nowrap;
+    }
+
+    .btn:hover {
+      background: #ff1a1a;
+      transform: scale(1.05);
+    }
+
+    .services {
+      display: flex;
+      gap: 20px;
+      padding: 40px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.05);
+      backdrop-filter: blur(5px);
+      padding: 20px;
+      width: 250px;
+      border-radius: 15px;
+      transition: 0.3s;
+      text-align: center;
+      color: #fff;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    details {
+      margin-top: 10px;
+      font-size: 14px;
+      text-align: left;
+    }
+
+    summary {
+      cursor: pointer;
+      font-weight: 600;
+      margin-bottom: 5px;
+      color: #fff;
+    }
+
+    details p {
+      margin: 5px 0;
+      color: #ccc;
+    }
+
+    .contact-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin: 20px 0;
+      gap: 10px;
+    }
+
+    .contact-row p {
+      margin: 0;
+      color: #ddd;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      color: #ccc;
+    }
+
+    /* responsive biar gak ancur di HP */
+    @media (max-width: 600px) {
+      .contact-row {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .hero h1 {
+        font-size: 28px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div><b>maiden on black water advisor</b></div>
+  <nav>
+    <a href="#home">home</a>
+    <a href="#services">testimoni</a>
+    <a href="#contact">contact</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <h1>teman curhat hingga konsultan profesional</h1>
+  <p>masih tersedia slot, klik tombol merah dibawah</p>
+
+  <a href="checkout.html">
+  <button class="btn">book sekarang</button>
+</a>
+</section>
+
+<section class="services" id="services">
+
+  <div class="card">
+    <h3>curhat is calling</h3>
+    <p>curhat santai tanpa basa basi, nanti juga nyaman sendiri</p>
+
+    <details>
+      <summary>FAQ</summary>
+      <p><b>durasi?</b> 1 jam</p>
+      <p><b>via apa?</b> chat / call</p>
+      <p><b>available?</b> setiap reservasi</p>
+      <p><b>bisa pilih?</b> bisa</p>
+    </details>
+  </div>
+
+  <div class="card">
+    <h3>mingguan bareng</h3>
+    <p>ketemu langsung, jadwal fleksibel</p>
+
+    <details>
+      <summary>FAQ</summary>
+      <p><b>berapa kali?</b> 1x seminggu</p>
+      <p><b>lokasi?</b> sesuai janji</p>
+      <p><b>durasi?</b> 30 menit - 5 jam</p>
+    </details>
+  </div>
+
+  <div class="card">
+    <h3>priority bulan</h3>
+    <p>full support 1 bulan penuh</p>
+
+    <details>
+      <summary>FAQ</summary>
+      <p><b>jadwal?</b> khusus</p>
+      <p><b>durasi?</b> fleksibel</p>
+      <p><b>cocok buat?</b> fase hidup chaos</p>
+    </details>
+  </div>
+
+</section>
+
+<section style="text-align:center; padding:40px;">
+  <h2>testimoni</h2>
+
+  <div style="display:flex; justify-content:center; gap:20px; flex-wrap:wrap;">
+
+    <div class="card">
+      <img src="https://randomuser.me/api/portraits/men/75.jpg" width="80" style="border-radius:50%;">
+      <p>"Icham, 24"</p>
+      <p>"nyaman banget, dikasih saran yang baik"</p>
+    </div>
+
+    <div class="card">
+      <img src="https://randomuser.me/api/portraits/women/65.jpg" width="80" style="border-radius:50%;">
+      <p>"Maddie, 34"</p>
+      <p>"dapet insight, minta pendapat pun juga jujur dan niat"</p>
+    </div>
+
+    <div class="card">
+      <img src="https://randomuser.me/api/portraits/men/52.jpg" width="80" style="border-radius:50%;">
+      <p>"Curry, 18"</p>
+      <p>"worth it, bisa diajak tukar pemikiran"</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact" style="padding:50px; max-width:700px; margin:auto;">
+  <h2 style="text-align:center;">contact us</h2>
+
+  <div class="contact-row">
+    <p>klik tombol disamping untuk tanya administrasi</p>
+    <a href="https://wa.me/62"><button class="btn">hubungi</button></a>
+  </div>
+
+  <div class="contact-row">
+    <p>klik tombol disamping untuk komplain</p>
+    <a href="https://wa.me/62"><button class="btn">hubungi</button></a>
+  </div>
+
+  <p style="text-align:center; margin-top:30px;">
+    maidenonblackwater@gmail.com
+  </p>
+</section>
+
+<footer>
+  <p>© 2026 maiden on black water advisor</p>
+</footer>
+
+</body>
+</html>
